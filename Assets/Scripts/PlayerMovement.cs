@@ -1,4 +1,5 @@
 
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +7,13 @@ public class PlayerMovement : MonoBehaviour
 {
     public float speed;
     public Rigidbody rb;
+    public GameObject bullet;
+    public GameObject bulletPos;
+
+    public float shootDelay = 0.0f;
+
+    private bool canShoot = true;
+    private float shootTimer;
 
     void Update()
     {
@@ -20,6 +28,24 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             rb.linearVelocity = Vector3.zero;
+        }
+
+        if (Keyboard.current.spaceKey.isPressed)
+        {
+            if (canShoot)
+            {
+                Instantiate(bullet, bulletPos.transform.position, bulletPos.transform.rotation);
+                shootTimer = shootDelay;
+                canShoot = false;
+            }
+        }
+        if(!canShoot)
+        {
+            shootTimer-= Time.deltaTime;
+            if(shootTimer <= 0)
+            {
+                canShoot = true;
+            }
         }
     }
 }
