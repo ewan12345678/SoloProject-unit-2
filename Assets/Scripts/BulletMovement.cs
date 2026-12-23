@@ -17,6 +17,11 @@ public class BulletMovement : MonoBehaviour
             Debug.Log("destroyed self");
             Destroy(gameObject);
         }
+        if(other.gameObject.tag == "enemy")
+        {
+            Destroy(gameObject);
+            Destroy(other.gameObject);
+        }
 
     }
 }
