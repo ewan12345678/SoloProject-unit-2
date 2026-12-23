@@ -8,4 +8,15 @@ public class BulletMovement : MonoBehaviour
     {
         rb.linearVelocity = new Vector3(speed, 0, 0);
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        Debug.Log("Entered collision");
+        if(other.gameObject.tag == "bulletDestroy")
+        {
+            Debug.Log("destroyed self");
+            Destroy(gameObject);
+        }
+
+    }
 }
