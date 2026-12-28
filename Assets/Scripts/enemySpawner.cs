@@ -20,7 +20,14 @@ public class enemySpawner : MonoBehaviour
         {
             spawnTimer = spawnTime;
             int randomIndex = Random.Range(0, enemies.Length);
-            Instantiate(enemies[randomIndex], transform.position, transform.rotation);
+            if(randomIndex == 0)
+            {
+                Instantiate(enemies[randomIndex], transform.position, transform.rotation);
+            }
+            else
+            {
+                Instantiate(enemies[randomIndex], transform.position, new Quaternion(0.0f,0.0f,0.0f,0.0f));
+            }
             transform.position = new Vector3(transform.position.x, transform.position.y, Random.Range(-margin, margin));
         }
         else

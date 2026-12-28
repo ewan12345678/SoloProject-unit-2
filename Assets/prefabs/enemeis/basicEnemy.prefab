@@ -521,7 +521,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75def1d5d206d9148bacfc572145bcec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BasicEnemy
-  speed: 5
+  speed: 2.5
   rb: {fileID: 4979515762321254842}
 --- !u!1 &5003878913400154225
 GameObject:
