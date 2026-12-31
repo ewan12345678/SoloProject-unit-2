@@ -155,3 +155,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BulletMovement
   speed: -10
   rb: {fileID: 8952868247626903331}
+  explosionFx: {fileID: 5191490602783934805, guid: b6eafd359585c904cad59291b366ccad, type: 3}

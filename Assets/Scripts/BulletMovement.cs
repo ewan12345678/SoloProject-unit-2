@@ -4,6 +4,8 @@ public class BulletMovement : MonoBehaviour
 {
     public float speed;
     public Rigidbody rb;
+    public GameObject explosionFx;
+
     void Update()
     {
         rb.linearVelocity = new Vector3(speed, 0, 0);
@@ -21,6 +23,8 @@ public class BulletMovement : MonoBehaviour
         {
             Destroy(gameObject);
             Destroy(other.gameObject);
+            Instantiate(explosionFx, other.gameObject.transform.position, other.gameObject.transform.rotation);
+            
         }
 
     }

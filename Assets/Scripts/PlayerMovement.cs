@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     public float speed;
+    public float drag = 0.02f;
     public Rigidbody rb;
     public GameObject bullet;
     public GameObject bulletPos;
@@ -27,7 +28,8 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            rb.linearVelocity = Vector3.zero;
+            rb.linearVelocity = Vector3.Lerp(rb.linearVelocity, Vector3.zero, drag);
+
         }
 
         if (Keyboard.current.spaceKey.isPressed)

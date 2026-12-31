@@ -10506,8 +10506,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -212.2, y: 151.8}
-  m_SizeDelta: {x: -424.4, y: -303.6}
+  m_AnchoredPosition: {x: -717.70795, y: 470.65887}
+  m_SizeDelta: {x: -1435.4159, y: -941.3177}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1590871952
 MonoBehaviour:
@@ -14878,7 +14878,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -234.63, y: 166}
+  m_AnchoredPosition: {x: -860, y: 515}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2072476773
@@ -15480,6 +15480,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 13
+  drag: 0.05
   rb: {fileID: 2110075572}
   bullet: {fileID: 7648408243458603481, guid: aaa0ed78db952c64185b04a833784aea, type: 3}
   bulletPos: {fileID: 340032320}
